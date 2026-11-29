@@ -78,7 +78,7 @@ output:
 // the free tool. The pair id is issued by the research team after consent.
 export function researchConfigBlock(pairId) {
   return `
-# Research mode (pilot study). Issued after consent; see certainty.naucode.io/pilot-vi/
+# Research mode (pilot study). Issued after consent.
 research:
   pairId: ${pairId}
   consent: true

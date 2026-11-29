@@ -21,7 +21,7 @@ authors:
     affiliation: NAUCode
     orcid: "https://orcid.org/0009-0009-8236-0504"
 version: 0.6.0
-date-released: 2026-10-18
+date-released: 2026-11-29
 license: MIT
 doi: 10.5281/zenodo.22026189
 repository-code: "https://github.com/naucodehq/certainty-scan"
